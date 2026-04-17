@@ -1,0 +1,12 @@
+# 🔐 Python Login System
+
+A simple file-based login system built with Python.
+
+## Features
+- User Registration
+- User Login
+- File Handling (users.txt)
+
+## How to Run
+```bash
+python main.py
